@@ -7,6 +7,12 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://uptimestudio.ru/blog/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://uptimestudio.ru/blog/telegram-bot-40-percent.html</loc>
     <lastmod>2026-08-12</lastmod>
     <changefreq>monthly</changefreq>
